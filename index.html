@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>REGISTRATION FORM</title>
+
+    <style>
+        table,
+        td,
+        th {
+            border-collapse: collapse;
+        }
+        
+        td {
+            padding: 0px;
+            border: 4px solid black;
+            margin: 0;
+            padding-left: 15px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+        
+        th {
+            border: 4px solid black;
+            background-color: rgb(185, 230, 101);
+            font-size: 25px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+        
+        table {
+            border: 2px solid black;
+            width: 40%;
+        }
+        
+        .single_row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 3px;
+        }
+        
+        h2 {
+            font-size: 30px;
+        }
+        
+        body {
+            font-family: "Times New Roman";
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <center>
+            <h1> REGISTRATION FORM</h1>
+
+            <form>
+                <table>
+                    <tr>
+                        <th colspan="2">Personal Details:</th>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="first_name">First Name : *</label>
+                        </td>
+                        <td>
+                            <input type="text" id="first_name" required />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="last_name">Last Name : *</label>
+                        </td>
+                        <td>
+                            <input type="text" id="last_name" required />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="email_address">Email : *</label>
+                        </td>
+                        <td>
+                            <input type="email" required id="email_address" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="phone_number">Phone Number :</label>
+                        </td>
+                        <td>
+                            <input type="tel" id="phone_number" maxlength="10" minlength="10" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th colspan="2">Account Details:</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="username">Username : *</label>
+                        </td>
+                        <td>
+                            <input type="text" required id="username" maxlength="15" minlength="5" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="Password">Password : *</label>
+                        </td>
+                        <td>
+                            <input type="password" required id="Password" maxlength="15" minlength="8" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="confirm_Password">Confirm Password : *</label>
+                        </td>
+                        <td>
+                            <input type="password" required id="confirm_Password" maxlength="15" minlength="8" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th colspan="2">Address:</th>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="adddress_line_1">Address line 1 : *</label>
+                        </td>
+                        <td>
+                            <textarea rows="5" cols="30" id="adddress_line_1" required></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="adddress_line_2">Address line 2 :</label>
+                        </td>
+                        <td>
+                            <textarea rows="5" cols="30" id="adddress_line_2"></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="city">City : *</label>
+                        </td>
+                        <td>
+                            <input type="text" id="city" required />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="state">State :</label>
+                        </td>
+                        <td>
+                            <select id="state">
+                <option selected>Delhi</option>
+                <option>Uttar Pradesh</option>
+                <option>Uttrakhand</option>
+                <option>Punjab</option>
+                <option>Telengana</option>
+              </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="zipcode">Zip-Code : *</label>
+                        </td>
+                        <td>
+                            <input type="number" id="zipcode" maxlength="5" minlength="5" required />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th colspan="2">Preferences:</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>Gender : *</label>
+                        </td>
+                        <td>
+                            <label for="male_rbtn">male</label>
+
+                            <input type="radio" id="male_rbtn" name="gender" value="male" />
+
+                            <label for="female_rbtn">female</label>
+                            <input type="radio" id="female_rbtn" name="gender" value="female" />
+
+                            <label for="other_rbtn">other</label>
+                            <input type="radio" id="other_rbtn" name="gender" value="other" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="Subscribe">Subscribe to Newsletter :</label>
+                        </td>
+                        <td>
+                            <input type="checkbox" id="subscribe_check_btn" required />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="">Short Bio :</label>
+                        </td>
+                        <td>
+                            <textarea rows="5" cols="30" id="short_bio" maxlength="200" placeholder="tell us about yourself"></textarea>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">
+                            <div class="single_row">
+                                <input type="checkbox" id="terms_condition" required />
+                                <label for="terms_condition">agrees to the terms and conditions *</label>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <div class="single_row">
+                                <input type="submit" value="Register" />
+                                <input type="reset" />
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+            <hr />
+
+            <h2>Terms and Conditions</h2>
+            <iframe width="40%" heigth="100px" srcdoc=" <h3>Terms and Conditions</h3>
+        <p>Welcome to our registration portal. By registration , you agree to following terms and condtions:</p>
+        <ul>
+            <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nobis, harum?</li>
+            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui, maiores.</li>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, aliquam!</li>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, obcaecati.</li>
+        </ul>"></iframe>
+        </center>
+    </div>
+</body>
+
+</html>
